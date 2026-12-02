@@ -1,0 +1,21 @@
+schema_version = 3
+id = "caveman"
+name = "Caveman for Overseer"
+version = "5"
+summary = "Unofficial. Loads the terse-reply rules from JuliusBrussee/caveman; code, commands and numbers stay exact."
+homepage = "https://github.com/JuliusBrussee/caveman"
+
+# Upstream Caveman's own rule file, pinned. Its license and notice travel with it.
+[sources.caveman]
+github = "JuliusBrussee/caveman"
+commit = "70f4f34e834893ea9af9f4fc6022266bd56d18b1"   # the tag v4.2.0
+track = "tags"
+include = ["LICENSE", "NOTICE"]
+
+# This turn's one prose style (the most specific switch wins among style mods).
+[[hooks.turn]]
+action = "add_text"
+target = "system"
+slot = "style"
+source = "caveman"
+file = "skills/caveman/SKILL.md"
