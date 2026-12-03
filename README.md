@@ -1,8 +1,10 @@
 # Overseer mod for Caveman (unofficial)
 
-[Caveman](https://github.com/JuliusBrussee/caveman) is a separate project by Julius Brussee. This mod connects it to Overseer. It is not made, endorsed by or affiliated with that project.
+[Caveman](https://github.com/JuliusBrussee/caveman) is a separate project by Julius Brussee. This mod connects it to [Overseer](https://beelol.github.io/overseer-site/), a Mac app for running coding agents. The mod is not made, endorsed by or affiliated with that project.
 
-A recipe for Overseer: it applies upstream [Caveman](https://github.com/JuliusBrussee/caveman)'s terse-reply rule file, read at the pinned commit in `mod.toml`. This repository holds only the recipe.
+This mod is a recipe: it applies upstream [Caveman](https://github.com/JuliusBrussee/caveman)'s terse-reply rule file, read at the pinned commit in `mod.toml`. This repository holds only the recipe.
+
+To install it, open the Mods menu in Overseer, choose **Install from GitHub…** and enter `github.com/beelol/overseer-mod-caveman@v5`.
 
 ## License
 
